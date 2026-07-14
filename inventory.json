@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Laptop",
+        "price": 82500.0,
+        "category": "Electronics",
+        "quantity": 10
+    },
+    {
+        "name": "Headphones",
+        "price": 2750.0,
+        "category": "Electronics",
+        "quantity": 3
+    },
+    {
+        "name": "T-Shirt",
+        "price": 548.9,
+        "category": "Fashion",
+        "quantity": 20
+    },
+    {
+        "name": "Jeans",
+        "price": 1980.0,
+        "category": "Fashion",
+        "quantity": 4
+    },
+    {
+        "name": "Sneakers",
+        "price": 1320.0,
+        "category": "Fashion",
+        "quantity": 7
+    },
+    {
+        "name": "Microwave",
+        "price": 9350.0,
+        "category": "Appliances",
+        "quantity": 2
+    }
+]
